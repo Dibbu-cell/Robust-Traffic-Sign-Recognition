@@ -45,13 +45,13 @@ CLASS_NAMES = {
 }
 
 MODEL_NAMES = {
-    "baseline_cnn": "Baseline CNN",
-    "A0_full_model": "A0 — Full Proposed Model",
-    "A1_no_residual": "A1 — No Residual",
-    "A2_no_batchnorm": "A2 — No BatchNorm",
-    "A3_no_corruption": "A3 — No Corruption Training",
-    "A4_no_gap": "A4 — No GAP",
-    "resnet18": "ResNet-18"
+    "baseline_cnn": "Baseline — Standard CNN",
+    "A0_full_model": "A0 — Full Lightweight Residual CNN",
+    "A1_no_residual": "A1 — CNN Without Skip Connections",
+    "A2_no_batchnorm": "A2 — Residual CNN Without BatchNorm",
+    "A3_no_corruption": "A3 — Residual CNN With Standard Training",
+    "A4_no_gap": "A4 — Residual CNN With Flatten Classifier",
+    "resnet18": "Reference — Adapted ResNet-18"
 }
 
 CORRUPTIONS = {

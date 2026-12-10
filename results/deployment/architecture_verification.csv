@@ -1,0 +1,8 @@
+Experiment,Model,Parameters,ClassifierInputFeatures,ClassifierParameters,OutputClasses,LayerExecutionRecords,ArchitectureStages,Verification
+baseline_cnn,Baseline — Standard CNN,99019,128,5547,43,16,7,PASSED
+A0_full_model,A0 — Full Lightweight Residual CNN,312907,128,5547,43,30,8,PASSED
+A1_no_residual,A1 — CNN Without Skip Connections,302283,128,5547,43,25,8,PASSED
+A2_no_batchnorm,A2 — Residual CNN Without BatchNorm,312235,128,5547,43,30,8,PASSED
+A3_no_corruption,A3 — Residual CNN With Standard Training,312907,128,5547,43,30,8,PASSED
+A4_no_gap,A4 — Residual CNN With Flatten Classifier,659659,8192,352299,43,30,8,PASSED
+resnet18,Reference — Adapted ResNet-18,11190891,512,22059,43,61,9,PASSED

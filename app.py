@@ -21,6 +21,8 @@ from utils.inference import (
     gradcam
 )
 
+from utils.architecture_explorer import render_architecture_explorer
+
 st.set_page_config(
     page_title="Robust Traffic Sign Recognition",
     page_icon="🚦",
@@ -130,7 +132,7 @@ m3.metric("Parameter Reduction", "97.20%")
 m4.metric("Corrupted Macro F1", "85.70%")
 
 st.caption(
-    "Metrics above describe A0 on the official test set. "
+    "Metrics above describe A0 — Full Lightweight Residual CNN on the official test set. "
     "Parameter reduction is relative to adapted ResNet-18."
 )
 
@@ -162,6 +164,7 @@ st.sidebar.markdown(
 
 tabs = st.tabs([
     "Interactive Recognition",
+    "Model Architecture Explorer",
     "Research Results",
     "Ablation Studies",
     "Explainability & Methodology"
@@ -424,12 +427,31 @@ with tabs[0]:
 # Tab 2: Research results
 # ------------------------------------------------------------
 
+
+
+# ------------------------------------------------------------
+# Tab 2: Model Architecture Explorer
+# ------------------------------------------------------------
+
 with tabs[1]:
+
+    render_architecture_explorer()
+
+
+with tabs[2]:
 
     st.header("Experimental Results")
 
     performance = read_csv(
         "final_performance_efficiency_comparison.csv"
+    )
+
+    performance = performance.copy()
+
+    performance["Model"] = (
+        performance["Experiment"]
+        .map(MODEL_NAMES)
+        .fillna(performance["Model"])
     )
 
     leaderboard = performance[[
@@ -510,12 +532,22 @@ with tabs[1]:
 # Tab 3: Ablation studies
 # ------------------------------------------------------------
 
-with tabs[2]:
+with tabs[3]:
 
     st.header("Controlled Ablation Experiments")
 
     ablations = read_csv(
         "statistics/final_ablation_effects.csv"
+    )
+
+    ablations = ablations.copy()
+
+    ablations.insert(
+        1,
+        "Model Description",
+        ablations["Experiment"]
+        .map(MODEL_NAMES)
+        .fillna(ablations["Experiment"])
     )
 
     st.dataframe(
@@ -564,7 +596,7 @@ with tabs[2]:
 # Tab 4: Explainability and methodology
 # ------------------------------------------------------------
 
-with tabs[3]:
+with tabs[4]:
 
     st.header("Explainability and Research Methodology")
 

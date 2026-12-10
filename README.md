@@ -230,8 +230,44 @@ The original research notebook and complete dataset preparation workflow are req
 4. Hendrycks and Dietterich, Benchmarking Neural Network Robustness to Common Corruptions and Perturbations, 2019.
 
 
-## Dataset Attribution
 
-See [DATASET_NOTICE.md](DATASET_NOTICE.md).
+## Interactive Model Architecture Explorer
 
-Selected image-containing research figures are retained in the private research archive.
+The Streamlit application includes an interactive
+architecture explorer for all seven experimental models.
+
+Features include:
+
+- Descriptive model names and experiment identifiers.
+- Network architecture and tensor dimension diagrams.
+- Residual and projection shortcut visualization.
+- Interactive stage and layer inspection.
+- Actual PyTorch forward-hook tensor shape verification.
+- Mathematical trainable parameter calculations.
+- Architectural and training component comparison.
+- Clean and corrupted performance comparison.
+- Parameter, MAC and checkpoint-size comparison.
+
+### Model identification
+
+| ID | Model description |
+|---|---|
+| Baseline | Standard CNN |
+| A0 | Full Lightweight Residual CNN |
+| A1 | CNN Without Skip Connections |
+| A2 | Residual CNN Without BatchNorm |
+| A3 | Residual CNN With Standard Training |
+| A4 | Residual CNN With Flatten Classifier |
+| Reference | Adapted ResNet-18 |
+
+A0 and A3 have identical network architectures.
+Their difference is the training augmentation strategy.
+
+A2 was selected using validation macro F1 before
+official test evaluation. A0 achieved the highest
+observed clean and mean corrupted test macro F1.
+
+Architecture inspection uses a dummy forward pass
+through the model definitions and does not modify
+the trained checkpoints.
+
