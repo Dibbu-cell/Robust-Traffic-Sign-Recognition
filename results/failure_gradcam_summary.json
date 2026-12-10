@@ -1,0 +1,52 @@
+{
+    "analyzed_models": [
+        "A0_full_model",
+        "A2_no_batchnorm",
+        "A3_no_corruption"
+    ],
+    "original_proposed_model": "A0_full_model",
+    "validation_selected_model": "A2_no_batchnorm",
+    "augmentation_control_model": "A3_no_corruption",
+    "test_images": 12630,
+    "a0_clean_errors": 193,
+    "a0_high_confidence_clean_errors": 30,
+    "worst_corruption": "occlusion",
+    "worst_severity": 3,
+    "worst_condition_accuracy": 0.4211401425178147,
+    "worst_condition_macro_f1": 0.3386252806702053,
+    "worst_condition_a0_only_correct": 3150,
+    "worst_condition_a3_only_correct": 546,
+    "worst_condition_both_wrong": 6765,
+    "clean_gradcam_examples": 8,
+    "corrupted_gradcam_examples": 9,
+    "gradcam_heatmaps_generated": 42,
+    "nonzero_gradcam_heatmaps": 42,
+    "gradcam_target_layers": {
+        "A0_full_model": "stage3.conv2",
+        "A2_no_batchnorm": "stage3.conv2",
+        "A3_no_corruption": "stage3.conv2"
+    },
+    "gradcam_prediction_verification": true,
+    "calibration_bins": 15,
+    "calibration_configurations": 6,
+    "research_figures_generated": 11,
+    "research_figure_files": [
+        "25_01_high_confidence_clean_errors.png",
+        "25_02_top_confusion_pairs.png",
+        "25_03_augmentation_success_cases.png",
+        "25_04_augmentation_counterexamples.png",
+        "25_05_shared_corruption_failures.png",
+        "25_06_clean_gradcam_analysis.png",
+        "25_07_a0_a2_gradcam_comparison.png",
+        "25_08_corrupted_gradcam_comparison.png",
+        "25_09_confidence_calibration.png",
+        "25_ablation_parameter_comparison.png",
+        "25_baseline_vs_proposed_learning_curves.png"
+    ],
+    "new_training_performed": false,
+    "model_weights_modified": false,
+    "checkpoint_integrity_verified": true,
+    "failure_analysis_completed": true,
+    "gradcam_analysis_completed": true,
+    "execution_time_seconds": 27.119844436645508
+}

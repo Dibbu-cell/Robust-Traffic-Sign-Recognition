@@ -1,0 +1,23 @@
+{
+    "project_title": "Robust and Resource-Efficient Traffic Sign Recognition Using Lightweight Residual CNNs",
+    "repository_url": "https://github.com/Dibbu-cell/Robust-Traffic-Sign-Recognition",
+    "dataset": "GTSRB",
+    "num_classes": 43,
+    "image_size": 32,
+    "seed": 42,
+    "deployment_device": "cpu",
+    "original_proposed_model": "A0_full_model",
+    "validation_selected_model": "A2_no_batchnorm",
+    "experiments": [
+        "baseline_cnn",
+        "A0_full_model",
+        "A1_no_residual",
+        "A2_no_batchnorm",
+        "A3_no_corruption",
+        "A4_no_gap",
+        "resnet18"
+    ],
+    "checkpoint_integrity_verified": true,
+    "new_training_performed": false,
+    "model_weights_modified": false
+}

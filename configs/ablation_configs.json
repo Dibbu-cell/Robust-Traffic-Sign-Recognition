@@ -1,0 +1,32 @@
+{
+    "A0_full_model": {
+        "use_residual": true,
+        "use_bn": true,
+        "use_gap": true,
+        "corruption_training": true
+    },
+    "A1_no_residual": {
+        "use_residual": false,
+        "use_bn": true,
+        "use_gap": true,
+        "corruption_training": true
+    },
+    "A2_no_batchnorm": {
+        "use_residual": true,
+        "use_bn": false,
+        "use_gap": true,
+        "corruption_training": true
+    },
+    "A3_no_corruption": {
+        "use_residual": true,
+        "use_bn": true,
+        "use_gap": true,
+        "corruption_training": false
+    },
+    "A4_no_gap": {
+        "use_residual": true,
+        "use_bn": true,
+        "use_gap": false,
+        "corruption_training": true
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "gpu_memory_gib": 14.56317138671875,
+    "torch_version": "2.14.1+cu130",
+    "torchvision_version": "0.29.1+cu130",
+    "cuda_version": "13.0",
+    "dataset_checksum_verified": true,
+    "training_images": 31349,
+    "validation_images": 7830,
+    "test_images": 12630,
+    "batch_size": 64,
+    "num_workers": 2,
+    "checkpoints_verified": 7,
+    "deterministic_corruptions_verified": 15,
+    "mixed_precision_verified": true,
+    "runtime_ready": true
+}

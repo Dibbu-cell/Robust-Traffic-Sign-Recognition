@@ -1,0 +1,499 @@
+Experiment,TrueClass,TrueClassName,PredictedClass,PredictedClassName,Count
+baseline_cnn,8,Speed limit (120 km/h),5,Speed limit (80 km/h),34
+A4_no_gap,18,General caution,26,Traffic signals,31
+A2_no_batchnorm,27,Pedestrians,11,Right-of-way at next intersection,30
+baseline_cnn,17,No entry,5,Speed limit (80 km/h),30
+resnet18,27,Pedestrians,21,Double curve,30
+baseline_cnn,11,Right-of-way at next intersection,30,Beware of ice or snow,29
+A4_no_gap,19,Dangerous curve to the left,23,Slippery road,29
+A1_no_residual,21,Double curve,12,Priority road,28
+resnet18,18,General caution,25,Road work,26
+A4_no_gap,5,Speed limit (80 km/h),2,Speed limit (50 km/h),26
+A0_full_model,17,No entry,13,Yield,24
+A0_full_model,21,Double curve,12,Priority road,22
+A3_no_corruption,6,End of speed limit (80 km/h),41,End of no passing,22
+A0_full_model,3,Speed limit (60 km/h),5,Speed limit (80 km/h),22
+baseline_cnn,4,Speed limit (70 km/h),1,Speed limit (30 km/h),21
+baseline_cnn,39,Keep left,33,Turn right ahead,20
+baseline_cnn,42,End of no passing for vehicles over 3.5 tonnes,41,End of no passing,19
+baseline_cnn,33,Turn right ahead,39,Keep left,18
+A2_no_batchnorm,5,Speed limit (80 km/h),2,Speed limit (50 km/h),18
+A0_full_model,22,Bumpy road,25,Road work,18
+baseline_cnn,18,General caution,11,Right-of-way at next intersection,18
+baseline_cnn,21,Double curve,29,Bicycles crossing,18
+baseline_cnn,30,Beware of ice or snow,29,Bicycles crossing,18
+A1_no_residual,27,Pedestrians,21,Double curve,17
+A3_no_corruption,22,Bumpy road,25,Road work,17
+A3_no_corruption,21,Double curve,12,Priority road,17
+A3_no_corruption,18,General caution,21,Double curve,16
+A4_no_gap,6,End of speed limit (80 km/h),8,Speed limit (120 km/h),16
+baseline_cnn,30,Beware of ice or snow,23,Slippery road,16
+A2_no_batchnorm,21,Double curve,18,General caution,15
+A1_no_residual,4,Speed limit (70 km/h),1,Speed limit (30 km/h),15
+resnet18,22,Bumpy road,25,Road work,14
+A4_no_gap,7,Speed limit (100 km/h),5,Speed limit (80 km/h),14
+A4_no_gap,30,Beware of ice or snow,29,Bicycles crossing,14
+A2_no_batchnorm,21,Double curve,24,Road narrows on the right,14
+A0_full_model,4,Speed limit (70 km/h),1,Speed limit (30 km/h),13
+A1_no_residual,42,End of no passing for vehicles over 3.5 tonnes,12,Priority road,13
+A3_no_corruption,21,Double curve,38,Keep right,13
+baseline_cnn,3,Speed limit (60 km/h),5,Speed limit (80 km/h),13
+A2_no_batchnorm,18,General caution,21,Double curve,13
+baseline_cnn,22,Bumpy road,25,Road work,13
+baseline_cnn,27,Pedestrians,26,Traffic signals,13
+A4_no_gap,7,Speed limit (100 km/h),8,Speed limit (120 km/h),13
+A3_no_corruption,3,Speed limit (60 km/h),5,Speed limit (80 km/h),12
+baseline_cnn,27,Pedestrians,29,Bicycles crossing,12
+resnet18,6,End of speed limit (80 km/h),13,Yield,12
+baseline_cnn,37,Go straight or left,35,Ahead only,11
+A1_no_residual,30,Beware of ice or snow,29,Bicycles crossing,11
+baseline_cnn,42,End of no passing for vehicles over 3.5 tonnes,6,End of speed limit (80 km/h),11
+A1_no_residual,38,Keep right,40,Roundabout mandatory,11
+baseline_cnn,7,Speed limit (100 km/h),5,Speed limit (80 km/h),11
+A3_no_corruption,25,Road work,27,Pedestrians,11
+A1_no_residual,27,Pedestrians,11,Right-of-way at next intersection,11
+baseline_cnn,31,Wild animals crossing,20,Dangerous curve to the right,11
+A1_no_residual,42,End of no passing for vehicles over 3.5 tonnes,41,End of no passing,10
+resnet18,5,Speed limit (80 km/h),1,Speed limit (30 km/h),9
+A4_no_gap,2,Speed limit (50 km/h),1,Speed limit (30 km/h),9
+resnet18,18,General caution,26,Traffic signals,9
+A2_no_batchnorm,18,General caution,26,Traffic signals,9
+A1_no_residual,33,Turn right ahead,39,Keep left,9
+A4_no_gap,27,Pedestrians,29,Bicycles crossing,8
+baseline_cnn,25,Road work,40,Roundabout mandatory,8
+A4_no_gap,5,Speed limit (80 km/h),3,Speed limit (60 km/h),8
+A4_no_gap,18,General caution,27,Pedestrians,8
+A0_full_model,18,General caution,26,Traffic signals,8
+A2_no_batchnorm,38,Keep right,36,Go straight or right,8
+A2_no_batchnorm,4,Speed limit (70 km/h),1,Speed limit (30 km/h),8
+A2_no_batchnorm,6,End of speed limit (80 km/h),38,Keep right,8
+baseline_cnn,12,Priority road,2,Speed limit (50 km/h),8
+baseline_cnn,21,Double curve,16,Vehicles over 3.5 tonnes prohibited,8
+A4_no_gap,18,General caution,19,Dangerous curve to the left,8
+A4_no_gap,40,Roundabout mandatory,1,Speed limit (30 km/h),8
+baseline_cnn,41,End of no passing,9,No passing,8
+baseline_cnn,18,General caution,28,Children crossing,7
+A4_no_gap,18,General caution,21,Double curve,7
+A4_no_gap,18,General caution,24,Road narrows on the right,7
+baseline_cnn,18,General caution,26,Traffic signals,7
+resnet18,31,Wild animals crossing,20,Dangerous curve to the right,7
+A0_full_model,18,General caution,21,Double curve,7
+A4_no_gap,42,End of no passing for vehicles over 3.5 tonnes,41,End of no passing,7
+A1_no_residual,18,General caution,31,Wild animals crossing,7
+A2_no_batchnorm,5,Speed limit (80 km/h),8,Speed limit (120 km/h),7
+baseline_cnn,35,Ahead only,40,Roundabout mandatory,7
+A4_no_gap,5,Speed limit (80 km/h),8,Speed limit (120 km/h),7
+A2_no_batchnorm,12,Priority road,13,Yield,7
+baseline_cnn,11,Right-of-way at next intersection,20,Dangerous curve to the right,7
+A4_no_gap,28,Children crossing,29,Bicycles crossing,6
+resnet18,10,No passing for vehicles over 3.5 tonnes,20,Dangerous curve to the right,6
+A0_full_model,38,Keep right,33,Turn right ahead,6
+baseline_cnn,2,Speed limit (50 km/h),1,Speed limit (30 km/h),6
+A1_no_residual,31,Wild animals crossing,20,Dangerous curve to the right,6
+A2_no_batchnorm,5,Speed limit (80 km/h),1,Speed limit (30 km/h),6
+A0_full_model,25,Road work,27,Pedestrians,6
+A2_no_batchnorm,31,Wild animals crossing,20,Dangerous curve to the right,6
+A4_no_gap,30,Beware of ice or snow,23,Slippery road,6
+resnet18,32,End of all speed and passing limits,13,Yield,5
+A1_no_residual,18,General caution,24,Road narrows on the right,5
+baseline_cnn,5,Speed limit (80 km/h),2,Speed limit (50 km/h),5
+A1_no_residual,18,General caution,19,Dangerous curve to the left,5
+A1_no_residual,18,General caution,26,Traffic signals,5
+A2_no_batchnorm,12,Priority road,35,Ahead only,5
+A2_no_batchnorm,30,Beware of ice or snow,11,Right-of-way at next intersection,5
+A2_no_batchnorm,42,End of no passing for vehicles over 3.5 tonnes,41,End of no passing,5
+A3_no_corruption,25,Road work,11,Right-of-way at next intersection,5
+A3_no_corruption,30,Beware of ice or snow,11,Right-of-way at next intersection,5
+A4_no_gap,4,Speed limit (70 km/h),1,Speed limit (30 km/h),5
+A0_full_model,21,Double curve,40,Roundabout mandatory,5
+baseline_cnn,25,Road work,22,Bumpy road,5
+resnet18,4,Speed limit (70 km/h),1,Speed limit (30 km/h),5
+resnet18,39,Keep left,33,Turn right ahead,5
+baseline_cnn,41,End of no passing,42,End of no passing for vehicles over 3.5 tonnes,5
+baseline_cnn,35,Ahead only,34,Turn left ahead,5
+A4_no_gap,20,Dangerous curve to the right,23,Slippery road,5
+A4_no_gap,18,General caution,23,Slippery road,5
+baseline_cnn,26,Traffic signals,20,Dangerous curve to the right,5
+resnet18,38,Keep right,40,Roundabout mandatory,5
+baseline_cnn,13,Yield,38,Keep right,4
+baseline_cnn,18,General caution,1,Speed limit (30 km/h),4
+resnet18,3,Speed limit (60 km/h),5,Speed limit (80 km/h),4
+A4_no_gap,31,Wild animals crossing,21,Double curve,4
+resnet18,6,End of speed limit (80 km/h),5,Speed limit (80 km/h),4
+A4_no_gap,20,Dangerous curve to the right,28,Children crossing,4
+A4_no_gap,27,Pedestrians,21,Double curve,4
+A1_no_residual,2,Speed limit (50 km/h),1,Speed limit (30 km/h),4
+A1_no_residual,5,Speed limit (80 km/h),3,Speed limit (60 km/h),4
+A1_no_residual,22,Bumpy road,25,Road work,4
+baseline_cnn,5,Speed limit (80 km/h),7,Speed limit (100 km/h),4
+baseline_cnn,7,Speed limit (100 km/h),3,Speed limit (60 km/h),4
+A3_no_corruption,18,General caution,27,Pedestrians,4
+A3_no_corruption,18,General caution,26,Traffic signals,4
+A0_full_model,12,Priority road,40,Roundabout mandatory,4
+A3_no_corruption,30,Beware of ice or snow,23,Slippery road,4
+baseline_cnn,38,Keep right,40,Roundabout mandatory,4
+A0_full_model,15,No vehicles,1,Speed limit (30 km/h),4
+A4_no_gap,27,Pedestrians,26,Traffic signals,4
+baseline_cnn,30,Beware of ice or snow,20,Dangerous curve to the right,4
+A4_no_gap,21,Double curve,18,General caution,4
+A4_no_gap,28,Children crossing,23,Slippery road,4
+A4_no_gap,25,Road work,22,Bumpy road,4
+A4_no_gap,25,Road work,27,Pedestrians,4
+baseline_cnn,17,No entry,14,Stop,4
+baseline_cnn,12,Priority road,15,No vehicles,4
+A4_no_gap,12,Priority road,15,No vehicles,4
+A4_no_gap,21,Double curve,38,Keep right,4
+A2_no_batchnorm,5,Speed limit (80 km/h),7,Speed limit (100 km/h),4
+A0_full_model,18,General caution,24,Road narrows on the right,4
+A0_full_model,38,Keep right,40,Roundabout mandatory,4
+A0_full_model,28,Children crossing,29,Bicycles crossing,4
+A1_no_residual,30,Beware of ice or snow,11,Right-of-way at next intersection,4
+A2_no_batchnorm,2,Speed limit (50 km/h),1,Speed limit (30 km/h),4
+A2_no_batchnorm,18,General caution,27,Pedestrians,4
+A2_no_batchnorm,22,Bumpy road,11,Right-of-way at next intersection,4
+A1_no_residual,38,Keep right,12,Priority road,4
+A4_no_gap,20,Dangerous curve to the right,11,Right-of-way at next intersection,3
+A4_no_gap,18,General caution,11,Right-of-way at next intersection,3
+baseline_cnn,27,Pedestrians,23,Slippery road,3
+A4_no_gap,22,Bumpy road,25,Road work,3
+baseline_cnn,12,Priority road,38,Keep right,3
+baseline_cnn,28,Children crossing,29,Bicycles crossing,3
+resnet18,5,Speed limit (80 km/h),2,Speed limit (50 km/h),3
+resnet18,4,Speed limit (70 km/h),0,Speed limit (20 km/h),3
+baseline_cnn,1,Speed limit (30 km/h),5,Speed limit (80 km/h),3
+baseline_cnn,0,Speed limit (20 km/h),1,Speed limit (30 km/h),3
+resnet18,37,Go straight or left,35,Ahead only,3
+resnet18,4,Speed limit (70 km/h),14,Stop,3
+resnet18,6,End of speed limit (80 km/h),42,End of no passing for vehicles over 3.5 tonnes,3
+resnet18,5,Speed limit (80 km/h),7,Speed limit (100 km/h),3
+baseline_cnn,18,General caution,29,Bicycles crossing,3
+baseline_cnn,18,General caution,38,Keep right,3
+A4_no_gap,35,Ahead only,34,Turn left ahead,3
+A4_no_gap,40,Roundabout mandatory,2,Speed limit (50 km/h),3
+A4_no_gap,41,End of no passing,32,End of all speed and passing limits,3
+A4_no_gap,30,Beware of ice or snow,24,Road narrows on the right,3
+baseline_cnn,12,Priority road,13,Yield,3
+baseline_cnn,17,No entry,26,Traffic signals,3
+baseline_cnn,38,Keep right,34,Turn left ahead,3
+A2_no_batchnorm,22,Bumpy road,0,Speed limit (20 km/h),3
+A2_no_batchnorm,28,Children crossing,29,Bicycles crossing,3
+A0_full_model,17,No entry,14,Stop,3
+A3_no_corruption,22,Bumpy road,0,Speed limit (20 km/h),3
+A0_full_model,18,General caution,25,Road work,3
+A0_full_model,18,General caution,19,Dangerous curve to the left,3
+A4_no_gap,6,End of speed limit (80 km/h),5,Speed limit (80 km/h),3
+A4_no_gap,5,Speed limit (80 km/h),7,Speed limit (100 km/h),3
+baseline_cnn,32,End of all speed and passing limits,41,End of no passing,3
+A3_no_corruption,38,Keep right,40,Roundabout mandatory,3
+A3_no_corruption,40,Roundabout mandatory,13,Yield,3
+A4_no_gap,5,Speed limit (80 km/h),1,Speed limit (30 km/h),3
+A4_no_gap,4,Speed limit (70 km/h),0,Speed limit (20 km/h),3
+A4_no_gap,5,Speed limit (80 km/h),0,Speed limit (20 km/h),3
+A3_no_corruption,40,Roundabout mandatory,33,Turn right ahead,3
+A3_no_corruption,25,Road work,4,Speed limit (70 km/h),3
+A1_no_residual,25,Road work,4,Speed limit (70 km/h),3
+A2_no_batchnorm,3,Speed limit (60 km/h),5,Speed limit (80 km/h),3
+A2_no_batchnorm,22,Bumpy road,25,Road work,3
+A1_no_residual,5,Speed limit (80 km/h),2,Speed limit (50 km/h),3
+A0_full_model,38,Keep right,12,Priority road,3
+resnet18,28,Children crossing,25,Road work,3
+resnet18,30,Beware of ice or snow,23,Slippery road,3
+resnet18,26,Traffic signals,30,Beware of ice or snow,3
+resnet18,17,No entry,13,Yield,3
+resnet18,12,Priority road,26,Traffic signals,3
+baseline_cnn,11,Right-of-way at next intersection,29,Bicycles crossing,3
+baseline_cnn,7,Speed limit (100 km/h),8,Speed limit (120 km/h),3
+baseline_cnn,8,Speed limit (120 km/h),4,Speed limit (70 km/h),3
+baseline_cnn,10,No passing for vehicles over 3.5 tonnes,5,Speed limit (80 km/h),3
+baseline_cnn,9,No passing,3,Speed limit (60 km/h),3
+baseline_cnn,2,Speed limit (50 km/h),5,Speed limit (80 km/h),3
+A4_no_gap,2,Speed limit (50 km/h),4,Speed limit (70 km/h),2
+baseline_cnn,35,Ahead only,33,Turn right ahead,2
+baseline_cnn,33,Turn right ahead,35,Ahead only,2
+baseline_cnn,42,End of no passing for vehicles over 3.5 tonnes,12,Priority road,2
+baseline_cnn,40,Roundabout mandatory,34,Turn left ahead,2
+A3_no_corruption,22,Bumpy road,39,Keep left,2
+A3_no_corruption,22,Bumpy road,23,Slippery road,2
+A3_no_corruption,18,General caution,24,Road narrows on the right,2
+A3_no_corruption,17,No entry,13,Yield,2
+A3_no_corruption,17,No entry,5,Speed limit (80 km/h),2
+A0_full_model,21,Double curve,1,Speed limit (30 km/h),2
+A3_no_corruption,27,Pedestrians,11,Right-of-way at next intersection,2
+A1_no_residual,21,Double curve,29,Bicycles crossing,2
+A3_no_corruption,4,Speed limit (70 km/h),2,Speed limit (50 km/h),2
+A3_no_corruption,2,Speed limit (50 km/h),1,Speed limit (30 km/h),2
+A2_no_batchnorm,39,Keep left,33,Turn right ahead,2
+A3_no_corruption,6,End of speed limit (80 km/h),13,Yield,2
+A3_no_corruption,6,End of speed limit (80 km/h),5,Speed limit (80 km/h),2
+A3_no_corruption,5,Speed limit (80 km/h),2,Speed limit (50 km/h),2
+A3_no_corruption,4,Speed limit (70 km/h),13,Yield,2
+A2_no_batchnorm,7,Speed limit (100 km/h),8,Speed limit (120 km/h),2
+A0_full_model,39,Keep left,33,Turn right ahead,2
+A1_no_residual,6,End of speed limit (80 km/h),41,End of no passing,2
+A1_no_residual,3,Speed limit (60 km/h),5,Speed limit (80 km/h),2
+A1_no_residual,7,Speed limit (100 km/h),8,Speed limit (120 km/h),2
+A1_no_residual,13,Yield,12,Priority road,2
+A0_full_model,22,Bumpy road,23,Slippery road,2
+baseline_cnn,21,Double curve,12,Priority road,2
+baseline_cnn,21,Double curve,10,No passing for vehicles over 3.5 tonnes,2
+resnet18,2,Speed limit (50 km/h),1,Speed limit (30 km/h),2
+resnet18,35,Ahead only,34,Turn left ahead,2
+baseline_cnn,1,Speed limit (30 km/h),7,Speed limit (100 km/h),2
+resnet18,39,Keep left,37,Go straight or left,2
+resnet18,35,Ahead only,36,Go straight or right,2
+baseline_cnn,6,End of speed limit (80 km/h),41,End of no passing,2
+A4_no_gap,22,Bumpy road,26,Traffic signals,2
+A4_no_gap,21,Double curve,12,Priority road,2
+A4_no_gap,20,Dangerous curve to the right,29,Bicycles crossing,2
+A4_no_gap,30,Beware of ice or snow,20,Dangerous curve to the right,2
+A4_no_gap,0,Speed limit (20 km/h),1,Speed limit (30 km/h),2
+A4_no_gap,25,Road work,37,Go straight or left,2
+baseline_cnn,12,Priority road,36,Go straight or right,2
+resnet18,28,Children crossing,29,Bicycles crossing,2
+baseline_cnn,15,No vehicles,13,Yield,2
+A0_full_model,2,Speed limit (50 km/h),1,Speed limit (30 km/h),2
+baseline_cnn,42,End of no passing for vehicles over 3.5 tonnes,32,End of all speed and passing limits,2
+A4_no_gap,18,General caution,28,Children crossing,2
+A4_no_gap,15,No vehicles,9,No passing,2
+A4_no_gap,12,Priority road,40,Roundabout mandatory,2
+baseline_cnn,22,Bumpy road,20,Dangerous curve to the right,2
+baseline_cnn,30,Beware of ice or snow,11,Right-of-way at next intersection,2
+baseline_cnn,27,Pedestrians,20,Dangerous curve to the right,2
+baseline_cnn,25,Road work,27,Pedestrians,2
+A4_no_gap,29,Bicycles crossing,23,Slippery road,2
+baseline_cnn,4,Speed limit (70 km/h),2,Speed limit (50 km/h),2
+baseline_cnn,3,Speed limit (60 km/h),2,Speed limit (50 km/h),2
+A2_no_batchnorm,4,Speed limit (70 km/h),2,Speed limit (50 km/h),2
+baseline_cnn,4,Speed limit (70 km/h),5,Speed limit (80 km/h),2
+resnet18,13,Yield,12,Priority road,2
+A1_no_residual,28,Children crossing,29,Bicycles crossing,2
+baseline_cnn,8,Speed limit (120 km/h),7,Speed limit (100 km/h),2
+A1_no_residual,18,General caution,21,Double curve,2
+A1_no_residual,30,Beware of ice or snow,20,Dangerous curve to the right,2
+A1_no_residual,17,No entry,14,Stop,2
+A4_no_gap,39,Keep left,33,Turn right ahead,2
+baseline_cnn,10,No passing for vehicles over 3.5 tonnes,9,No passing,1
+baseline_cnn,10,No passing for vehicles over 3.5 tonnes,16,Vehicles over 3.5 tonnes prohibited,1
+A4_no_gap,13,Yield,32,End of all speed and passing limits,1
+A4_no_gap,13,Yield,1,Speed limit (30 km/h),1
+A4_no_gap,12,Priority road,41,End of no passing,1
+baseline_cnn,11,Right-of-way at next intersection,24,Road narrows on the right,1
+baseline_cnn,24,Road narrows on the right,18,General caution,1
+baseline_cnn,23,Slippery road,31,Wild animals crossing,1
+baseline_cnn,23,Slippery road,19,Dangerous curve to the left,1
+baseline_cnn,11,Right-of-way at next intersection,25,Road work,1
+A4_no_gap,10,No passing for vehicles over 3.5 tonnes,17,No entry,1
+baseline_cnn,21,Double curve,31,Wild animals crossing,1
+resnet18,18,General caution,24,Road narrows on the right,1
+A4_no_gap,5,Speed limit (80 km/h),9,No passing,1
+A4_no_gap,5,Speed limit (80 km/h),10,No passing for vehicles over 3.5 tonnes,1
+A4_no_gap,7,Speed limit (100 km/h),1,Speed limit (30 km/h),1
+A4_no_gap,7,Speed limit (100 km/h),3,Speed limit (60 km/h),1
+A4_no_gap,8,Speed limit (120 km/h),3,Speed limit (60 km/h),1
+A4_no_gap,8,Speed limit (120 km/h),9,No passing,1
+baseline_cnn,13,Yield,40,Roundabout mandatory,1
+resnet18,18,General caution,21,Double curve,1
+baseline_cnn,17,No entry,6,End of speed limit (80 km/h),1
+baseline_cnn,17,No entry,25,Road work,1
+baseline_cnn,22,Bumpy road,23,Slippery road,1
+baseline_cnn,38,Keep right,2,Speed limit (50 km/h),1
+baseline_cnn,39,Keep left,40,Roundabout mandatory,1
+A4_no_gap,1,Speed limit (30 km/h),25,Road work,1
+A4_no_gap,2,Speed limit (50 km/h),9,No passing,1
+A4_no_gap,3,Speed limit (60 km/h),5,Speed limit (80 km/h),1
+A4_no_gap,3,Speed limit (60 km/h),10,No passing for vehicles over 3.5 tonnes,1
+A4_no_gap,4,Speed limit (70 km/h),7,Speed limit (100 km/h),1
+baseline_cnn,31,Wild animals crossing,33,Turn right ahead,1
+baseline_cnn,31,Wild animals crossing,40,Roundabout mandatory,1
+A3_no_corruption,33,Turn right ahead,39,Keep left,1
+A3_no_corruption,35,Ahead only,40,Roundabout mandatory,1
+A3_no_corruption,37,Go straight or left,35,Ahead only,1
+A3_no_corruption,40,Roundabout mandatory,12,Priority road,1
+baseline_cnn,22,Bumpy road,2,Speed limit (50 km/h),1
+A3_no_corruption,40,Roundabout mandatory,36,Go straight or right,1
+A4_no_gap,1,Speed limit (30 km/h),4,Speed limit (70 km/h),1
+baseline_cnn,24,Road narrows on the right,29,Bicycles crossing,1
+baseline_cnn,25,Road work,11,Right-of-way at next intersection,1
+baseline_cnn,25,Road work,18,General caution,1
+baseline_cnn,25,Road work,20,Dangerous curve to the right,1
+resnet18,12,Priority road,41,End of no passing,1
+baseline_cnn,25,Road work,31,Wild animals crossing,1
+resnet18,12,Priority road,36,Go straight or right,1
+resnet18,11,Right-of-way at next intersection,38,Keep right,1
+baseline_cnn,18,General caution,2,Speed limit (50 km/h),1
+baseline_cnn,22,Bumpy road,6,End of speed limit (80 km/h),1
+baseline_cnn,22,Bumpy road,14,Stop,1
+A3_no_corruption,40,Roundabout mandatory,35,Ahead only,1
+baseline_cnn,0,Speed limit (20 km/h),8,Speed limit (120 km/h),1
+baseline_cnn,0,Speed limit (20 km/h),4,Speed limit (70 km/h),1
+resnet18,24,Road narrows on the right,28,Children crossing,1
+resnet18,40,Roundabout mandatory,36,Go straight or right,1
+baseline_cnn,18,General caution,23,Slippery road,1
+resnet18,4,Speed limit (70 km/h),5,Speed limit (80 km/h),1
+resnet18,6,End of speed limit (80 km/h),33,Turn right ahead,1
+resnet18,7,Speed limit (100 km/h),1,Speed limit (30 km/h),1
+resnet18,7,Speed limit (100 km/h),5,Speed limit (80 km/h),1
+resnet18,7,Speed limit (100 km/h),8,Speed limit (120 km/h),1
+resnet18,22,Bumpy road,29,Bicycles crossing,1
+baseline_cnn,1,Speed limit (30 km/h),4,Speed limit (70 km/h),1
+resnet18,22,Bumpy road,12,Priority road,1
+baseline_cnn,18,General caution,19,Dangerous curve to the left,1
+A4_no_gap,40,Roundabout mandatory,7,Speed limit (100 km/h),1
+A4_no_gap,41,End of no passing,9,No passing,1
+resnet18,18,General caution,27,Pedestrians,1
+resnet18,2,Speed limit (50 km/h),5,Speed limit (80 km/h),1
+resnet18,2,Speed limit (50 km/h),8,Speed limit (120 km/h),1
+resnet18,3,Speed limit (60 km/h),7,Speed limit (100 km/h),1
+resnet18,3,Speed limit (60 km/h),11,Right-of-way at next intersection,1
+baseline_cnn,18,General caution,30,Beware of ice or snow,1
+baseline_cnn,18,General caution,31,Wild animals crossing,1
+A4_no_gap,25,Road work,11,Right-of-way at next intersection,1
+baseline_cnn,1,Speed limit (30 km/h),8,Speed limit (120 km/h),1
+baseline_cnn,21,Double curve,23,Slippery road,1
+A4_no_gap,38,Keep right,4,Speed limit (70 km/h),1
+A4_no_gap,38,Keep right,12,Priority road,1
+A4_no_gap,39,Keep left,37,Go straight or left,1
+baseline_cnn,18,General caution,10,No passing for vehicles over 3.5 tonnes,1
+baseline_cnn,37,Go straight or left,40,Roundabout mandatory,1
+resnet18,18,General caution,5,Speed limit (80 km/h),1
+A4_no_gap,32,End of all speed and passing limits,41,End of no passing,1
+A4_no_gap,33,Turn right ahead,39,Keep left,1
+A4_no_gap,35,Ahead only,2,Speed limit (50 km/h),1
+baseline_cnn,12,Priority road,29,Bicycles crossing,1
+baseline_cnn,12,Priority road,34,Turn left ahead,1
+resnet18,18,General caution,2,Speed limit (50 km/h),1
+baseline_cnn,13,Yield,25,Road work,1
+baseline_cnn,13,Yield,29,Bicycles crossing,1
+A4_no_gap,25,Road work,24,Road narrows on the right,1
+A4_no_gap,25,Road work,26,Traffic signals,1
+baseline_cnn,1,Speed limit (30 km/h),2,Speed limit (50 km/h),1
+resnet18,17,No entry,14,Stop,1
+resnet18,15,No vehicles,16,Vehicles over 3.5 tonnes prohibited,1
+A4_no_gap,30,Beware of ice or snow,11,Right-of-way at next intersection,1
+resnet18,15,No vehicles,13,Yield,1
+A4_no_gap,31,Wild animals crossing,20,Dangerous curve to the right,1
+baseline_cnn,30,Beware of ice or snow,18,General caution,1
+baseline_cnn,30,Beware of ice or snow,31,Wild animals crossing,1
+resnet18,42,End of no passing for vehicles over 3.5 tonnes,41,End of no passing,1
+A4_no_gap,21,Double curve,23,Slippery road,1
+resnet18,26,Traffic signals,23,Slippery road,1
+A4_no_gap,25,Road work,4,Speed limit (70 km/h),1
+resnet18,25,Road work,40,Roundabout mandatory,1
+resnet18,25,Road work,1,Speed limit (30 km/h),1
+resnet18,35,Ahead only,40,Roundabout mandatory,1
+A4_no_gap,25,Road work,31,Wild animals crossing,1
+A0_full_model,39,Keep left,35,Ahead only,1
+A0_full_model,40,Roundabout mandatory,1,Speed limit (30 km/h),1
+A0_full_model,40,Roundabout mandatory,12,Priority road,1
+A0_full_model,40,Roundabout mandatory,39,Keep left,1
+A1_no_residual,1,Speed limit (30 km/h),2,Speed limit (50 km/h),1
+A2_no_batchnorm,7,Speed limit (100 km/h),5,Speed limit (80 km/h),1
+A1_no_residual,30,Beware of ice or snow,28,Children crossing,1
+A2_no_batchnorm,8,Speed limit (120 km/h),4,Speed limit (70 km/h),1
+A2_no_batchnorm,11,Right-of-way at next intersection,30,Beware of ice or snow,1
+A2_no_batchnorm,12,Priority road,1,Speed limit (30 km/h),1
+A2_no_batchnorm,13,Yield,33,Turn right ahead,1
+A2_no_batchnorm,14,Stop,17,No entry,1
+A0_full_model,29,Bicycles crossing,28,Children crossing,1
+baseline_cnn,35,Ahead only,3,Speed limit (60 km/h),1
+A3_no_corruption,8,Speed limit (120 km/h),19,Dangerous curve to the left,1
+A3_no_corruption,11,Right-of-way at next intersection,25,Road work,1
+A3_no_corruption,13,Yield,12,Priority road,1
+A3_no_corruption,13,Yield,42,End of no passing for vehicles over 3.5 tonnes,1
+A3_no_corruption,15,No vehicles,2,Speed limit (50 km/h),1
+A3_no_corruption,15,No vehicles,5,Speed limit (80 km/h),1
+A3_no_corruption,15,No vehicles,13,Yield,1
+A3_no_corruption,4,Speed limit (70 km/h),12,Priority road,1
+A1_no_residual,30,Beware of ice or snow,24,Road narrows on the right,1
+A3_no_corruption,4,Speed limit (70 km/h),40,Roundabout mandatory,1
+A3_no_corruption,5,Speed limit (80 km/h),7,Speed limit (100 km/h),1
+A1_no_residual,25,Road work,27,Pedestrians,1
+A3_no_corruption,7,Speed limit (100 km/h),8,Speed limit (120 km/h),1
+A3_no_corruption,8,Speed limit (120 km/h),9,No passing,1
+A1_no_residual,21,Double curve,19,Dangerous curve to the left,1
+A1_no_residual,22,Bumpy road,23,Slippery road,1
+A1_no_residual,22,Bumpy road,26,Traffic signals,1
+A1_no_residual,24,Road narrows on the right,28,Children crossing,1
+resnet18,30,Beware of ice or snow,1,Speed limit (30 km/h),1
+resnet18,30,Beware of ice or snow,11,Right-of-way at next intersection,1
+resnet18,30,Beware of ice or snow,21,Double curve,1
+resnet18,30,Beware of ice or snow,29,Bicycles crossing,1
+A1_no_residual,13,Yield,35,Ahead only,1
+A1_no_residual,15,No vehicles,9,No passing,1
+A1_no_residual,17,No entry,13,Yield,1
+A1_no_residual,7,Speed limit (100 km/h),1,Speed limit (30 km/h),1
+A1_no_residual,18,General caution,11,Right-of-way at next intersection,1
+A1_no_residual,39,Keep left,37,Go straight or left,1
+A1_no_residual,8,Speed limit (120 km/h),4,Speed limit (70 km/h),1
+A1_no_residual,8,Speed limit (120 km/h),9,No passing,1
+A1_no_residual,10,No passing for vehicles over 3.5 tonnes,20,Dangerous curve to the right,1
+A1_no_residual,12,Priority road,40,Roundabout mandatory,1
+A2_no_batchnorm,21,Double curve,23,Slippery road,1
+A1_no_residual,2,Speed limit (50 km/h),3,Speed limit (60 km/h),1
+A1_no_residual,4,Speed limit (70 km/h),5,Speed limit (80 km/h),1
+A1_no_residual,4,Speed limit (70 km/h),11,Right-of-way at next intersection,1
+A1_no_residual,5,Speed limit (80 km/h),1,Speed limit (30 km/h),1
+A1_no_residual,5,Speed limit (80 km/h),4,Speed limit (70 km/h),1
+A1_no_residual,6,End of speed limit (80 km/h),12,Priority road,1
+A1_no_residual,42,End of no passing for vehicles over 3.5 tonnes,6,End of speed limit (80 km/h),1
+A0_full_model,30,Beware of ice or snow,11,Right-of-way at next intersection,1
+A0_full_model,38,Keep right,5,Speed limit (80 km/h),1
+A1_no_residual,8,Speed limit (120 km/h),3,Speed limit (60 km/h),1
+A2_no_batchnorm,4,Speed limit (70 km/h),13,Yield,1
+A0_full_model,21,Double curve,2,Speed limit (50 km/h),1
+A3_no_corruption,22,Bumpy road,41,End of no passing,1
+A3_no_corruption,24,Road narrows on the right,19,Dangerous curve to the left,1
+A0_full_model,2,Speed limit (50 km/h),5,Speed limit (80 km/h),1
+A0_full_model,3,Speed limit (60 km/h),10,No passing for vehicles over 3.5 tonnes,1
+A0_full_model,4,Speed limit (70 km/h),5,Speed limit (80 km/h),1
+A0_full_model,4,Speed limit (70 km/h),10,No passing for vehicles over 3.5 tonnes,1
+A0_full_model,4,Speed limit (70 km/h),13,Yield,1
+A0_full_model,7,Speed limit (100 km/h),1,Speed limit (30 km/h),1
+A2_no_batchnorm,4,Speed limit (70 km/h),8,Speed limit (120 km/h),1
+A3_no_corruption,17,No entry,7,Speed limit (100 km/h),1
+A3_no_corruption,17,No entry,14,Stop,1
+A1_no_residual,25,Road work,18,General caution,1
+A3_no_corruption,22,Bumpy road,28,Children crossing,1
+baseline_cnn,5,Speed limit (80 km/h),10,No passing for vehicles over 3.5 tonnes,1
+baseline_cnn,40,Roundabout mandatory,12,Priority road,1
+baseline_cnn,5,Speed limit (80 km/h),8,Speed limit (120 km/h),1
+baseline_cnn,40,Roundabout mandatory,35,Ahead only,1
+baseline_cnn,40,Roundabout mandatory,36,Go straight or right,1
+baseline_cnn,41,End of no passing,23,Slippery road,1
+baseline_cnn,41,End of no passing,32,End of all speed and passing limits,1
+baseline_cnn,41,End of no passing,38,Keep right,1
+baseline_cnn,5,Speed limit (80 km/h),1,Speed limit (30 km/h),1
+baseline_cnn,4,Speed limit (70 km/h),28,Children crossing,1
+baseline_cnn,35,Ahead only,12,Priority road,1
+baseline_cnn,4,Speed limit (70 km/h),7,Speed limit (100 km/h),1
+baseline_cnn,35,Ahead only,38,Keep right,1
+A2_no_batchnorm,4,Speed limit (70 km/h),0,Speed limit (20 km/h),1
+A2_no_batchnorm,39,Keep left,35,Ahead only,1
+A2_no_batchnorm,39,Keep left,37,Go straight or left,1
+A2_no_batchnorm,40,Roundabout mandatory,36,Go straight or right,1
+A2_no_batchnorm,7,Speed limit (100 km/h),1,Speed limit (30 km/h),1
+A3_no_corruption,3,Speed limit (60 km/h),7,Speed limit (100 km/h),1
+A2_no_batchnorm,6,End of speed limit (80 km/h),41,End of no passing,1
+A3_no_corruption,4,Speed limit (70 km/h),8,Speed limit (120 km/h),1
+A2_no_batchnorm,22,Bumpy road,23,Slippery road,1
+A2_no_batchnorm,23,Slippery road,21,Double curve,1
+A2_no_batchnorm,25,Road work,31,Wild animals crossing,1
+A2_no_batchnorm,26,Traffic signals,25,Road work,1
+A2_no_batchnorm,28,Children crossing,22,Bumpy road,1
+A2_no_batchnorm,30,Beware of ice or snow,25,Road work,1
+A0_full_model,15,No vehicles,7,Speed limit (100 km/h),1
+A2_no_batchnorm,38,Keep right,40,Roundabout mandatory,1
+A0_full_model,22,Bumpy road,11,Right-of-way at next intersection,1
+A2_no_batchnorm,5,Speed limit (80 km/h),3,Speed limit (60 km/h),1
+A0_full_model,25,Road work,18,General caution,1
+A3_no_corruption,25,Road work,40,Roundabout mandatory,1
+A2_no_batchnorm,4,Speed limit (70 km/h),20,Dangerous curve to the right,1
+A3_no_corruption,27,Pedestrians,21,Double curve,1
+A3_no_corruption,30,Beware of ice or snow,33,Turn right ahead,1
+A3_no_corruption,31,Wild animals crossing,10,No passing for vehicles over 3.5 tonnes,1
+A0_full_model,8,Speed limit (120 km/h),4,Speed limit (70 km/h),1
+A0_full_model,8,Speed limit (120 km/h),7,Speed limit (100 km/h),1
+A0_full_model,8,Speed limit (120 km/h),9,No passing,1
+A0_full_model,13,Yield,12,Priority road,1
+A0_full_model,15,No vehicles,5,Speed limit (80 km/h),1
+A2_no_batchnorm,30,Beware of ice or snow,28,Children crossing,1

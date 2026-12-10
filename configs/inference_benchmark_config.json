@@ -1,0 +1,35 @@
+{
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cpu_cores": 2,
+    "gpu_model": "Tesla T4",
+    "gpu_total_memory_mib": 14912.6875,
+    "python_version": "3.13.18",
+    "pytorch_version": "2.14.1+cu130",
+    "cuda_version": "13.0",
+    "cpu_threads": [
+        1,
+        2
+    ],
+    "batch_sizes": [
+        1,
+        16,
+        64
+    ],
+    "precision": "FP32",
+    "gpu_warmup_iterations": 30,
+    "gpu_measured_iterations": 100,
+    "cpu_warmup_iterations": 10,
+    "cpu_measured_iterations": 30,
+    "input_shape": [
+        3,
+        32,
+        32
+    ],
+    "preprocessing_included_in_latency": false,
+    "host_to_device_transfer_included": false,
+    "model_loading_included_in_latency": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "tf32_enabled": false,
+    "checkpoint_integrity_verified": true
+}

@@ -1,0 +1,16 @@
+Corruption,Severity,PixelIdentical,MaxPixelDifference
+Motion Blur,1,True,0
+Motion Blur,2,True,0
+Motion Blur,3,True,0
+Low Light,1,True,0
+Low Light,2,True,0
+Low Light,3,True,0
+Gaussian Noise,1,True,0
+Gaussian Noise,2,True,0
+Gaussian Noise,3,True,0
+Fog,1,True,0
+Fog,2,True,0
+Fog,3,True,0
+Occlusion,1,True,0
+Occlusion,2,True,0
+Occlusion,3,True,0

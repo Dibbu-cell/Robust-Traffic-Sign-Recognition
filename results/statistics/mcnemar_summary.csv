@@ -1,0 +1,7 @@
+Experiment,Model,Conditions,SignificantConditions,A0SignificantlyBetter,A0SignificantlyWorse
+A1_no_residual,A1 No Residual,15,6,0,6
+A2_no_batchnorm,A2 No BatchNorm,15,7,3,4
+A3_no_corruption,A3 No Corruption,15,12,12,0
+A4_no_gap,A4 No GAP,15,12,11,1
+baseline_cnn,Baseline CNN,15,15,15,0
+resnet18,ResNet-18,15,10,10,0

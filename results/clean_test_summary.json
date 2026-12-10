@@ -1,0 +1,23 @@
+{
+    "evaluated_models": 7,
+    "test_images_per_model": 12630,
+    "total_predictions": 88410,
+    "original_proposed_model": "A0_full_model",
+    "validation_selected_model": "A2_no_batchnorm",
+    "selected_model_test_accuracy": 0.9823436262866192,
+    "selected_model_test_macro_f1": 0.9681348247983762,
+    "selected_model_test_macro_precision": 0.9728314871899848,
+    "selected_model_test_macro_recall": 0.9671287771790804,
+    "selected_model_test_loss": 0.07924595805694683,
+    "selected_model_test_errors": 223,
+    "observed_highest_test_f1_model": "A0_full_model",
+    "observed_highest_test_macro_f1": 0.9793136808096379,
+    "checkpoint_integrity_verified": true,
+    "prediction_artifacts_verified": 28,
+    "total_evaluation_seconds": 33.400295328999164,
+    "new_training_performed": false,
+    "test_based_model_selection_performed": false,
+    "clean_test_evaluation_completed": true,
+    "corruption_evaluation_completed": false,
+    "inference_latency_benchmark_completed": false
+}

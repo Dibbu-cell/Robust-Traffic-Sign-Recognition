@@ -1,0 +1,126 @@
+{
+    "image_size": 32,
+    "num_classes": 43,
+    "mean": [
+        0.34457039144133594,
+        0.31616208625609865,
+        0.32535449228736724
+    ],
+    "std": [
+        0.2736594386920661,
+        0.2628111702397415,
+        0.26863748833901974
+    ],
+    "class_names": {
+        "0": "Speed limit (20 km/h)",
+        "1": "Speed limit (30 km/h)",
+        "2": "Speed limit (50 km/h)",
+        "3": "Speed limit (60 km/h)",
+        "4": "Speed limit (70 km/h)",
+        "5": "Speed limit (80 km/h)",
+        "6": "End of speed limit (80 km/h)",
+        "7": "Speed limit (100 km/h)",
+        "8": "Speed limit (120 km/h)",
+        "9": "No passing",
+        "10": "No passing for vehicles over 3.5 tonnes",
+        "11": "Right-of-way at next intersection",
+        "12": "Priority road",
+        "13": "Yield",
+        "14": "Stop",
+        "15": "No vehicles",
+        "16": "Vehicles over 3.5 tonnes prohibited",
+        "17": "No entry",
+        "18": "General caution",
+        "19": "Dangerous curve to the left",
+        "20": "Dangerous curve to the right",
+        "21": "Double curve",
+        "22": "Bumpy road",
+        "23": "Slippery road",
+        "24": "Road narrows on the right",
+        "25": "Road work",
+        "26": "Traffic signals",
+        "27": "Pedestrians",
+        "28": "Children crossing",
+        "29": "Bicycles crossing",
+        "30": "Beware of ice or snow",
+        "31": "Wild animals crossing",
+        "32": "End of all speed and passing limits",
+        "33": "Turn right ahead",
+        "34": "Turn left ahead",
+        "35": "Ahead only",
+        "36": "Go straight or right",
+        "37": "Go straight or left",
+        "38": "Keep right",
+        "39": "Keep left",
+        "40": "Roundabout mandatory",
+        "41": "End of no passing",
+        "42": "End of no passing for vehicles over 3.5 tonnes"
+    },
+    "corruption_types": [
+        "motion_blur",
+        "low_light",
+        "gaussian_noise",
+        "fog",
+        "occlusion"
+    ],
+    "corruption_config": {
+        "motion_blur": {
+            "1": 3,
+            "2": 5,
+            "3": 9
+        },
+        "low_light": {
+            "1": 0.7,
+            "2": 0.45,
+            "3": 0.25
+        },
+        "gaussian_noise": {
+            "1": 8,
+            "2": 18,
+            "3": 35
+        },
+        "fog": {
+            "1": 0.15,
+            "2": 0.35,
+            "3": 0.55
+        },
+        "occlusion": {
+            "1": 0.1,
+            "2": 0.2,
+            "3": 0.35
+        }
+    },
+    "ablation_configs": {
+        "A0_full_model": {
+            "use_residual": true,
+            "use_bn": true,
+            "use_gap": true,
+            "corruption_training": true
+        },
+        "A1_no_residual": {
+            "use_residual": false,
+            "use_bn": true,
+            "use_gap": true,
+            "corruption_training": true
+        },
+        "A2_no_batchnorm": {
+            "use_residual": true,
+            "use_bn": false,
+            "use_gap": true,
+            "corruption_training": true
+        },
+        "A3_no_corruption": {
+            "use_residual": true,
+            "use_bn": true,
+            "use_gap": true,
+            "corruption_training": false
+        },
+        "A4_no_gap": {
+            "use_residual": true,
+            "use_bn": true,
+            "use_gap": false,
+            "corruption_training": true
+        }
+    },
+    "seed": 42
+}

@@ -1,0 +1,69 @@
+{
+    "seed": 42,
+    "num_classes": 43,
+    "image_size": 32,
+    "experiments": [
+        "baseline_cnn",
+        "A0_full_model",
+        "A1_no_residual",
+        "A2_no_batchnorm",
+        "A3_no_corruption",
+        "A4_no_gap",
+        "resnet18"
+    ],
+    "original_proposed_model": "A0_full_model",
+    "validation_selected_model": "A2_no_batchnorm",
+    "selection_metric": "clean_validation_macro_f1",
+    "validation_selected_macro_f1": 0.9875174196293088,
+    "validation_selected_accuracy": 0.991698595146871,
+    "checkpoint_sha256": {
+        "baseline_cnn": "d070885b0a515cce24544fafcf3772f2faa4cb8e19bde047967ab64a1d40eebe",
+        "A0_full_model": "3a7568d73289462b4cc1eaf862682c619387e667d4ff7981f2f10bc50685031c",
+        "A1_no_residual": "8739a15a82a5763de639b879b76cbbeae21238777a40ba4ef13711ec004a5a92",
+        "A2_no_batchnorm": "39ef5571a5ded85a3f4a4258a56d330c0d404958a0c31c8eee4dc7b5443ae0e2",
+        "A3_no_corruption": "e671cb2159294fe7b28447249bf74c398d8764ca0ae4a6d8a6c958cc22c22cb1",
+        "A4_no_gap": "41f78d7f46aed93209420c97c7cd0ac22b1c952860e9108174c92f1c68515912",
+        "resnet18": "5a0b0007ae39cc30eaf144a13315e29212d0772b75fd043b13af37b69b442b3b"
+    },
+    "clean_test_images": 12630,
+    "corruption_types": [
+        "motion_blur",
+        "low_light",
+        "gaussian_noise",
+        "fog",
+        "occlusion"
+    ],
+    "severity_levels": [
+        1,
+        2,
+        3
+    ],
+    "corruption_conditions": 15,
+    "clean_test_predictions_planned": 88410,
+    "corrupted_test_predictions_planned": 1326150,
+    "evaluation_metrics": [
+        "accuracy",
+        "macro_precision",
+        "macro_recall",
+        "macro_f1",
+        "cross_entropy_loss"
+    ],
+    "robustness_metrics": [
+        "mean_corruption_accuracy",
+        "mean_corruption_macro_f1",
+        "absolute_accuracy_drop",
+        "absolute_macro_f1_drop",
+        "worst_condition_accuracy"
+    ],
+    "limitations": [
+        "Single random seed",
+        "Some ablations have different initial weights",
+        "A2 also enables convolution biases",
+        "A1 removes shortcut projection parameters",
+        "Training and validation augmentation differ",
+        "MAC estimates exclude normalization and pooling",
+        "Synthetic corruptions are not real-world validation",
+        "One training track excluded to prevent exact leakage"
+    ],
+    "further_model_tuning_using_test_results": false
+}

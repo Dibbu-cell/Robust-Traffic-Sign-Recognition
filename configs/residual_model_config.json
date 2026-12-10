@@ -1,0 +1,37 @@
+{
+    "model_name": "LightweightResidualCNN",
+    "input_channels": 3,
+    "input_size": 32,
+    "num_classes": 43,
+    "channels": [
+        32,
+        64,
+        128
+    ],
+    "blocks_per_stage": [
+        1,
+        1,
+        1
+    ],
+    "dropout": 0.2,
+    "use_residual": true,
+    "use_bn": true,
+    "use_gap": true,
+    "TotalParameters": 312907,
+    "TrainableParameters": 312907,
+    "NonTrainableParameters": 0,
+    "ParameterMemoryBytes": 1251628,
+    "BufferMemoryBytes": 5448,
+    "TotalStateMemoryBytes": 1257076,
+    "ParameterMemoryMiB": 1.1936454772949219,
+    "TotalStateMemoryMiB": 1.1988410949707031,
+    "macs": 49124736,
+    "estimated_flops": 98249472,
+    "flops_scope": "convolution_and_linear_only",
+    "pre_gap_receptive_field": 25,
+    "post_gap_receptive_field": 53,
+    "shortcut_verification": true,
+    "forward_pass_verified": true,
+    "backpropagation_verified": true,
+    "trained": false
+}

@@ -1,0 +1,37 @@
+{
+    "baseline_cnn": {
+        "architecture": "BaselineCNN",
+        "augmentation": "standard",
+        "initial_checkpoint": "baseline_initial_untrained.pth"
+    },
+    "A0_full_model": {
+        "architecture": "LightweightResidualCNN",
+        "augmentation": "robust",
+        "initial_checkpoint": "A0_full_model_initial_untrained.pth"
+    },
+    "resnet18": {
+        "architecture": "AdaptedResNet18",
+        "augmentation": "standard",
+        "initial_checkpoint": "resnet18_initial_untrained.pth"
+    },
+    "A1_no_residual": {
+        "architecture": "LightweightResidualCNN",
+        "augmentation": "robust",
+        "initial_checkpoint": "A1_no_residual_initial_untrained.pth"
+    },
+    "A2_no_batchnorm": {
+        "architecture": "LightweightResidualCNN",
+        "augmentation": "robust",
+        "initial_checkpoint": "A2_no_batchnorm_initial_untrained.pth"
+    },
+    "A3_no_corruption": {
+        "architecture": "LightweightResidualCNN",
+        "augmentation": "standard",
+        "initial_checkpoint": "A3_no_corruption_initial_untrained.pth"
+    },
+    "A4_no_gap": {
+        "architecture": "LightweightResidualCNN",
+        "augmentation": "robust",
+        "initial_checkpoint": "A4_no_gap_initial_untrained.pth"
+    }
+}

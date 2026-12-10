@@ -1,0 +1,302 @@
+Experiment,Model,ClassId,ClassName,MeanCorruptedRecall,WorstCorruptedRecall,TotalErrors
+A0_full_model,A0 Full Model,0,Speed limit (20 km/h),0.7233333333333333,0.03333333333333333,249
+A0_full_model,A0 Full Model,1,Speed limit (30 km/h),0.9389814814814815,0.5486111111111112,659
+A0_full_model,A0 Full Model,2,Speed limit (50 km/h),0.8728,0.328,1431
+A0_full_model,A0 Full Model,3,Speed limit (60 km/h),0.769925925925926,0.12666666666666668,1553
+A0_full_model,A0 Full Model,4,Speed limit (70 km/h),0.8591919191919193,0.296969696969697,1394
+A0_full_model,A0 Full Model,5,Speed limit (80 km/h),0.8951322751322751,0.4301587301587302,991
+A0_full_model,A0 Full Model,6,End of speed limit (80 km/h),0.8435555555555556,0.26,352
+A0_full_model,A0 Full Model,7,Speed limit (100 km/h),0.8709629629629629,0.3111111111111111,871
+A0_full_model,A0 Full Model,8,Speed limit (120 km/h),0.7890370370370371,0.20666666666666667,1424
+A0_full_model,A0 Full Model,9,No passing,0.886388888888889,0.3104166666666667,818
+A0_full_model,A0 Full Model,10,No passing for vehicles over 3.5 tonnes,0.9464646464646465,0.5590909090909091,530
+A0_full_model,A0 Full Model,11,Right-of-way at next intersection,0.8692063492063492,0.25476190476190474,824
+A0_full_model,A0 Full Model,12,Priority road,0.9553623188405798,0.7507246376811594,462
+A0_full_model,A0 Full Model,13,Yield,0.9797222222222222,0.8291666666666667,219
+A0_full_model,A0 Full Model,14,Stop,0.9449382716049383,0.6259259259259259,223
+A0_full_model,A0 Full Model,15,No vehicles,0.853968253968254,0.16666666666666666,460
+A0_full_model,A0 Full Model,16,Vehicles over 3.5 tonnes prohibited,0.852,0.18,333
+A0_full_model,A0 Full Model,17,No entry,0.8372222222222222,0.45555555555555555,879
+A0_full_model,A0 Full Model,18,General caution,0.7719658119658119,0.27692307692307694,1334
+A0_full_model,A0 Full Model,19,Dangerous curve to the left,0.7477777777777778,0.11666666666666667,227
+A0_full_model,A0 Full Model,20,Dangerous curve to the right,0.8844444444444445,0.14444444444444443,156
+A0_full_model,A0 Full Model,21,Double curve,0.5503703703703703,0.05555555555555555,607
+A0_full_model,A0 Full Model,22,Bumpy road,0.726111111111111,0.125,493
+A0_full_model,A0 Full Model,23,Slippery road,0.7648888888888888,0.0,529
+A0_full_model,A0 Full Model,24,Road narrows on the right,0.8325925925925926,0.18888888888888888,226
+A0_full_model,A0 Full Model,25,Road work,0.9411111111111111,0.7083333333333334,424
+A0_full_model,A0 Full Model,26,Traffic signals,0.9148148148148147,0.3,230
+A0_full_model,A0 Full Model,27,Pedestrians,0.6744444444444445,0.08333333333333333,293
+A0_full_model,A0 Full Model,28,Children crossing,0.8182222222222222,0.15333333333333332,409
+A0_full_model,A0 Full Model,29,Bicycles crossing,0.8148148148148149,0.05555555555555555,250
+A0_full_model,A0 Full Model,30,Beware of ice or snow,0.7342222222222222,0.08,598
+A0_full_model,A0 Full Model,31,Wild animals crossing,0.908641975308642,0.4740740740740741,370
+A0_full_model,A0 Full Model,32,End of all speed and passing limits,0.8666666666666667,0.3,120
+A0_full_model,A0 Full Model,33,Turn right ahead,0.9301587301587302,0.47619047619047616,220
+A0_full_model,A0 Full Model,34,Turn left ahead,0.9155555555555555,0.31666666666666665,152
+A0_full_model,A0 Full Model,35,Ahead only,0.8969230769230769,0.5384615384615384,603
+A0_full_model,A0 Full Model,36,Go straight or right,0.8783333333333334,0.2,219
+A0_full_model,A0 Full Model,37,Go straight or left,0.8966666666666666,0.21666666666666667,93
+A0_full_model,A0 Full Model,38,Keep right,0.9263768115942029,0.6855072463768116,762
+A0_full_model,A0 Full Model,39,Keep left,0.8392592592592593,0.5333333333333333,217
+A0_full_model,A0 Full Model,40,Roundabout mandatory,0.9,0.5333333333333333,135
+A0_full_model,A0 Full Model,41,End of no passing,0.8655555555555555,0.16666666666666666,121
+A0_full_model,A0 Full Model,42,End of no passing for vehicles over 3.5 tonnes,0.7977777777777778,0.14444444444444443,273
+A1_no_residual,A1 No Residual,0,Speed limit (20 km/h),0.8244444444444444,0.11666666666666667,158
+A1_no_residual,A1 No Residual,1,Speed limit (30 km/h),0.9023148148148149,0.35555555555555557,1055
+A1_no_residual,A1 No Residual,2,Speed limit (50 km/h),0.8744,0.2866666666666667,1413
+A1_no_residual,A1 No Residual,3,Speed limit (60 km/h),0.8546666666666667,0.1288888888888889,981
+A1_no_residual,A1 No Residual,4,Speed limit (70 km/h),0.8603030303030302,0.26212121212121214,1383
+A1_no_residual,A1 No Residual,5,Speed limit (80 km/h),0.8465608465608466,0.20793650793650795,1450
+A1_no_residual,A1 No Residual,6,End of speed limit (80 km/h),0.876,0.43333333333333335,279
+A1_no_residual,A1 No Residual,7,Speed limit (100 km/h),0.8371851851851851,0.22,1099
+A1_no_residual,A1 No Residual,8,Speed limit (120 km/h),0.8660740740740741,0.43555555555555553,904
+A1_no_residual,A1 No Residual,9,No passing,0.9297222222222222,0.5083333333333333,506
+A1_no_residual,A1 No Residual,10,No passing for vehicles over 3.5 tonnes,0.9554545454545454,0.7606060606060606,441
+A1_no_residual,A1 No Residual,11,Right-of-way at next intersection,0.9101587301587302,0.3476190476190476,566
+A1_no_residual,A1 No Residual,12,Priority road,0.9557487922705314,0.7347826086956522,458
+A1_no_residual,A1 No Residual,13,Yield,0.981574074074074,0.8513888888888889,199
+A1_no_residual,A1 No Residual,14,Stop,0.9602469135802469,0.7222222222222222,161
+A1_no_residual,A1 No Residual,15,No vehicles,0.9142857142857144,0.30952380952380953,270
+A1_no_residual,A1 No Residual,16,Vehicles over 3.5 tonnes prohibited,0.8813333333333334,0.18,267
+A1_no_residual,A1 No Residual,17,No entry,0.9237037037037037,0.6305555555555555,412
+A1_no_residual,A1 No Residual,18,General caution,0.7955555555555556,0.3435897435897436,1196
+A1_no_residual,A1 No Residual,19,Dangerous curve to the left,0.73,0.05,243
+A1_no_residual,A1 No Residual,20,Dangerous curve to the right,0.888888888888889,0.24444444444444444,150
+A1_no_residual,A1 No Residual,21,Double curve,0.5866666666666666,0.25555555555555554,558
+A1_no_residual,A1 No Residual,22,Bumpy road,0.8088888888888889,0.175,344
+A1_no_residual,A1 No Residual,23,Slippery road,0.7964444444444445,0.06,458
+A1_no_residual,A1 No Residual,24,Road narrows on the right,0.8348148148148148,0.14444444444444443,223
+A1_no_residual,A1 No Residual,25,Road work,0.9058333333333334,0.5229166666666667,678
+A1_no_residual,A1 No Residual,26,Traffic signals,0.9066666666666666,0.2722222222222222,252
+A1_no_residual,A1 No Residual,27,Pedestrians,0.46111111111111114,0.05,485
+A1_no_residual,A1 No Residual,28,Children crossing,0.8444444444444444,0.24,350
+A1_no_residual,A1 No Residual,29,Bicycles crossing,0.8577777777777779,0.12222222222222222,192
+A1_no_residual,A1 No Residual,30,Beware of ice or snow,0.6946666666666667,0.13333333333333333,687
+A1_no_residual,A1 No Residual,31,Wild animals crossing,0.9103703703703704,0.5259259259259259,363
+A1_no_residual,A1 No Residual,32,End of all speed and passing limits,0.8911111111111112,0.31666666666666665,98
+A1_no_residual,A1 No Residual,33,Turn right ahead,0.9,0.46190476190476193,315
+A1_no_residual,A1 No Residual,34,Turn left ahead,0.9188888888888889,0.25,146
+A1_no_residual,A1 No Residual,35,Ahead only,0.9006837606837607,0.48717948717948717,581
+A1_no_residual,A1 No Residual,36,Go straight or right,0.9116666666666667,0.35,159
+A1_no_residual,A1 No Residual,37,Go straight or left,0.8911111111111111,0.36666666666666664,98
+A1_no_residual,A1 No Residual,38,Keep right,0.9310144927536232,0.7057971014492753,714
+A1_no_residual,A1 No Residual,39,Keep left,0.8237037037037037,0.5111111111111111,238
+A1_no_residual,A1 No Residual,40,Roundabout mandatory,0.9392592592592592,0.6777777777777778,82
+A1_no_residual,A1 No Residual,41,End of no passing,0.8822222222222221,0.11666666666666667,106
+A1_no_residual,A1 No Residual,42,End of no passing for vehicles over 3.5 tonnes,0.5866666666666667,0.03333333333333333,558
+A2_no_batchnorm,A2 No BatchNorm,0,Speed limit (20 km/h),0.7933333333333333,0.016666666666666666,186
+A2_no_batchnorm,A2 No BatchNorm,1,Speed limit (30 km/h),0.923425925925926,0.5027777777777778,827
+A2_no_batchnorm,A2 No BatchNorm,2,Speed limit (50 km/h),0.8656888888888888,0.244,1511
+A2_no_batchnorm,A2 No BatchNorm,3,Speed limit (60 km/h),0.8438518518518519,0.15333333333333332,1054
+A2_no_batchnorm,A2 No BatchNorm,4,Speed limit (70 km/h),0.8717171717171718,0.4303030303030303,1270
+A2_no_batchnorm,A2 No BatchNorm,5,Speed limit (80 km/h),0.7795767195767195,0.17936507936507937,2083
+A2_no_batchnorm,A2 No BatchNorm,6,End of speed limit (80 km/h),0.8213333333333334,0.35333333333333333,402
+A2_no_batchnorm,A2 No BatchNorm,7,Speed limit (100 km/h),0.8222222222222223,0.13111111111111112,1200
+A2_no_batchnorm,A2 No BatchNorm,8,Speed limit (120 km/h),0.8819259259259259,0.5311111111111111,797
+A2_no_batchnorm,A2 No BatchNorm,9,No passing,0.8991666666666667,0.33125,726
+A2_no_batchnorm,A2 No BatchNorm,10,No passing for vehicles over 3.5 tonnes,0.9131313131313131,0.3575757575757576,860
+A2_no_batchnorm,A2 No BatchNorm,11,Right-of-way at next intersection,0.922063492063492,0.45476190476190476,491
+A2_no_batchnorm,A2 No BatchNorm,12,Priority road,0.9322705314009663,0.6347826086956522,701
+A2_no_batchnorm,A2 No BatchNorm,13,Yield,0.9860185185185185,0.875,151
+A2_no_batchnorm,A2 No BatchNorm,14,Stop,0.9432098765432099,0.6333333333333333,230
+A2_no_batchnorm,A2 No BatchNorm,15,No vehicles,0.9101587301587302,0.2857142857142857,283
+A2_no_batchnorm,A2 No BatchNorm,16,Vehicles over 3.5 tonnes prohibited,0.8786666666666666,0.19333333333333333,273
+A2_no_batchnorm,A2 No BatchNorm,17,No entry,0.937037037037037,0.4861111111111111,340
+A2_no_batchnorm,A2 No BatchNorm,18,General caution,0.758974358974359,0.17692307692307693,1410
+A2_no_batchnorm,A2 No BatchNorm,19,Dangerous curve to the left,0.8044444444444444,0.13333333333333333,176
+A2_no_batchnorm,A2 No BatchNorm,20,Dangerous curve to the right,0.8970370370370371,0.23333333333333334,139
+A2_no_batchnorm,A2 No BatchNorm,21,Double curve,0.5844444444444444,0.17777777777777778,561
+A2_no_batchnorm,A2 No BatchNorm,22,Bumpy road,0.7944444444444444,0.14166666666666666,370
+A2_no_batchnorm,A2 No BatchNorm,23,Slippery road,0.7897777777777778,0.08666666666666667,473
+A2_no_batchnorm,A2 No BatchNorm,24,Road narrows on the right,0.8377777777777777,0.14444444444444443,219
+A2_no_batchnorm,A2 No BatchNorm,25,Road work,0.9218055555555557,0.48125,563
+A2_no_batchnorm,A2 No BatchNorm,26,Traffic signals,0.9237037037037037,0.3055555555555556,206
+A2_no_batchnorm,A2 No BatchNorm,27,Pedestrians,0.3944444444444445,0.0,545
+A2_no_batchnorm,A2 No BatchNorm,28,Children crossing,0.8337777777777777,0.14666666666666667,374
+A2_no_batchnorm,A2 No BatchNorm,29,Bicycles crossing,0.8207407407407408,0.07777777777777778,242
+A2_no_batchnorm,A2 No BatchNorm,30,Beware of ice or snow,0.6333333333333333,0.02,825
+A2_no_batchnorm,A2 No BatchNorm,31,Wild animals crossing,0.8501234567901235,0.34444444444444444,607
+A2_no_batchnorm,A2 No BatchNorm,32,End of all speed and passing limits,0.88,0.2833333333333333,108
+A2_no_batchnorm,A2 No BatchNorm,33,Turn right ahead,0.9431746031746031,0.49047619047619045,179
+A2_no_batchnorm,A2 No BatchNorm,34,Turn left ahead,0.9455555555555556,0.375,98
+A2_no_batchnorm,A2 No BatchNorm,35,Ahead only,0.9295726495726496,0.5487179487179488,412
+A2_no_batchnorm,A2 No BatchNorm,36,Go straight or right,0.9149999999999999,0.275,153
+A2_no_batchnorm,A2 No BatchNorm,37,Go straight or left,0.9244444444444445,0.3,68
+A2_no_batchnorm,A2 No BatchNorm,38,Keep right,0.9406763285024156,0.6971014492753623,614
+A2_no_batchnorm,A2 No BatchNorm,39,Keep left,0.8200000000000001,0.28888888888888886,243
+A2_no_batchnorm,A2 No BatchNorm,40,Roundabout mandatory,0.8962962962962963,0.4,140
+A2_no_batchnorm,A2 No BatchNorm,41,End of no passing,0.8655555555555556,0.03333333333333333,121
+A2_no_batchnorm,A2 No BatchNorm,42,End of no passing for vehicles over 3.5 tonnes,0.7674074074074074,0.06666666666666667,314
+A3_no_corruption,A3 No Corruption,0,Speed limit (20 km/h),0.7355555555555555,0.0,238
+A3_no_corruption,A3 No Corruption,1,Speed limit (30 km/h),0.8125925925925925,0.12222222222222222,2024
+A3_no_corruption,A3 No Corruption,2,Speed limit (50 km/h),0.8232,0.076,1989
+A3_no_corruption,A3 No Corruption,3,Speed limit (60 km/h),0.7201481481481481,0.03777777777777778,1889
+A3_no_corruption,A3 No Corruption,4,Speed limit (70 km/h),0.7442424242424243,0.06666666666666667,2532
+A3_no_corruption,A3 No Corruption,5,Speed limit (80 km/h),0.8200000000000001,0.3238095238095238,1701
+A3_no_corruption,A3 No Corruption,6,End of speed limit (80 km/h),0.5204444444444445,0.0,1079
+A3_no_corruption,A3 No Corruption,7,Speed limit (100 km/h),0.6894814814814815,0.11555555555555555,2096
+A3_no_corruption,A3 No Corruption,8,Speed limit (120 km/h),0.7204444444444444,0.15555555555555556,1887
+A3_no_corruption,A3 No Corruption,9,No passing,0.8137500000000001,0.03958333333333333,1341
+A3_no_corruption,A3 No Corruption,10,No passing for vehicles over 3.5 tonnes,0.7422222222222222,0.021212121212121213,2552
+A3_no_corruption,A3 No Corruption,11,Right-of-way at next intersection,0.813015873015873,0.1595238095238095,1178
+A3_no_corruption,A3 No Corruption,12,Priority road,0.8697584541062803,0.3869565217391304,1348
+A3_no_corruption,A3 No Corruption,13,Yield,0.9647222222222223,0.75,381
+A3_no_corruption,A3 No Corruption,14,Stop,0.811604938271605,0.2074074074074074,763
+A3_no_corruption,A3 No Corruption,15,No vehicles,0.7612698412698413,0.03333333333333333,752
+A3_no_corruption,A3 No Corruption,16,Vehicles over 3.5 tonnes prohibited,0.784,0.02,486
+A3_no_corruption,A3 No Corruption,17,No entry,0.7603703703703704,0.18888888888888888,1294
+A3_no_corruption,A3 No Corruption,18,General caution,0.6528205128205129,0.03076923076923077,2031
+A3_no_corruption,A3 No Corruption,19,Dangerous curve to the left,0.6922222222222222,0.08333333333333333,277
+A3_no_corruption,A3 No Corruption,20,Dangerous curve to the right,0.8118518518518518,0.08888888888888889,254
+A3_no_corruption,A3 No Corruption,21,Double curve,0.5562962962962963,0.1,599
+A3_no_corruption,A3 No Corruption,22,Bumpy road,0.6294444444444445,0.09166666666666666,667
+A3_no_corruption,A3 No Corruption,23,Slippery road,0.672,0.06,738
+A3_no_corruption,A3 No Corruption,24,Road narrows on the right,0.725925925925926,0.03333333333333333,370
+A3_no_corruption,A3 No Corruption,25,Road work,0.8044444444444444,0.20833333333333334,1408
+A3_no_corruption,A3 No Corruption,26,Traffic signals,0.8240740740740741,0.07777777777777778,475
+A3_no_corruption,A3 No Corruption,27,Pedestrians,0.5855555555555555,0.0,373
+A3_no_corruption,A3 No Corruption,28,Children crossing,0.7777777777777778,0.07333333333333333,500
+A3_no_corruption,A3 No Corruption,29,Bicycles crossing,0.7725925925925926,0.06666666666666667,307
+A3_no_corruption,A3 No Corruption,30,Beware of ice or snow,0.5462222222222223,0.0,1021
+A3_no_corruption,A3 No Corruption,31,Wild animals crossing,0.7338271604938272,0.003703703703703704,1078
+A3_no_corruption,A3 No Corruption,32,End of all speed and passing limits,0.7411111111111112,0.0,233
+A3_no_corruption,A3 No Corruption,33,Turn right ahead,0.8457142857142856,0.2,486
+A3_no_corruption,A3 No Corruption,34,Turn left ahead,0.8583333333333333,0.15,255
+A3_no_corruption,A3 No Corruption,35,Ahead only,0.8104273504273504,0.34615384615384615,1109
+A3_no_corruption,A3 No Corruption,36,Go straight or right,0.7661111111111112,0.016666666666666666,421
+A3_no_corruption,A3 No Corruption,37,Go straight or left,0.7411111111111112,0.0,233
+A3_no_corruption,A3 No Corruption,38,Keep right,0.9134299516908213,0.672463768115942,896
+A3_no_corruption,A3 No Corruption,39,Keep left,0.677037037037037,0.05555555555555555,436
+A3_no_corruption,A3 No Corruption,40,Roundabout mandatory,0.7577777777777778,0.12222222222222222,327
+A3_no_corruption,A3 No Corruption,41,End of no passing,0.8388888888888889,0.08333333333333333,145
+A3_no_corruption,A3 No Corruption,42,End of no passing for vehicles over 3.5 tonnes,0.6540740740740741,0.05555555555555555,467
+A4_no_gap,A4 No GAP,0,Speed limit (20 km/h),0.6577777777777778,0.06666666666666667,308
+A4_no_gap,A4 No GAP,1,Speed limit (30 km/h),0.8967592592592593,0.3888888888888889,1115
+A4_no_gap,A4 No GAP,2,Speed limit (50 km/h),0.8526222222222223,0.19333333333333333,1658
+A4_no_gap,A4 No GAP,3,Speed limit (60 km/h),0.8234074074074074,0.17333333333333334,1192
+A4_no_gap,A4 No GAP,4,Speed limit (70 km/h),0.8986868686868686,0.4893939393939394,1003
+A4_no_gap,A4 No GAP,5,Speed limit (80 km/h),0.7437037037037036,0.1365079365079365,2422
+A4_no_gap,A4 No GAP,6,End of speed limit (80 km/h),0.7382222222222222,0.3466666666666667,589
+A4_no_gap,A4 No GAP,7,Speed limit (100 km/h),0.7337777777777779,0.12444444444444444,1797
+A4_no_gap,A4 No GAP,8,Speed limit (120 km/h),0.8788148148148148,0.4,818
+A4_no_gap,A4 No GAP,9,No passing,0.9362499999999999,0.54375,459
+A4_no_gap,A4 No GAP,10,No passing for vehicles over 3.5 tonnes,0.9267676767676768,0.44696969696969696,725
+A4_no_gap,A4 No GAP,11,Right-of-way at next intersection,0.8961904761904762,0.38095238095238093,654
+A4_no_gap,A4 No GAP,12,Priority road,0.9543961352657004,0.7565217391304347,472
+A4_no_gap,A4 No GAP,13,Yield,0.9875,0.9069444444444444,135
+A4_no_gap,A4 No GAP,14,Stop,0.9412345679012346,0.7222222222222222,238
+A4_no_gap,A4 No GAP,15,No vehicles,0.9215873015873016,0.37142857142857144,247
+A4_no_gap,A4 No GAP,16,Vehicles over 3.5 tonnes prohibited,0.856,0.26,324
+A4_no_gap,A4 No GAP,17,No entry,0.9596296296296296,0.6583333333333333,218
+A4_no_gap,A4 No GAP,18,General caution,0.6885470085470085,0.2205128205128205,1822
+A4_no_gap,A4 No GAP,19,Dangerous curve to the left,0.508888888888889,0.31666666666666665,442
+A4_no_gap,A4 No GAP,20,Dangerous curve to the right,0.7118518518518518,0.05555555555555555,389
+A4_no_gap,A4 No GAP,21,Double curve,0.6607407407407407,0.07777777777777778,458
+A4_no_gap,A4 No GAP,22,Bumpy road,0.8522222222222222,0.20833333333333334,266
+A4_no_gap,A4 No GAP,23,Slippery road,0.8662222222222222,0.23333333333333334,301
+A4_no_gap,A4 No GAP,24,Road narrows on the right,0.8303703703703704,0.14444444444444443,229
+A4_no_gap,A4 No GAP,25,Road work,0.8604166666666667,0.3416666666666667,1005
+A4_no_gap,A4 No GAP,26,Traffic signals,0.9444444444444444,0.49444444444444446,150
+A4_no_gap,A4 No GAP,27,Pedestrians,0.5911111111111111,0.03333333333333333,368
+A4_no_gap,A4 No GAP,28,Children crossing,0.7893333333333333,0.21333333333333335,474
+A4_no_gap,A4 No GAP,29,Bicycles crossing,0.8051851851851851,0.06666666666666667,263
+A4_no_gap,A4 No GAP,30,Beware of ice or snow,0.5377777777777778,0.05333333333333334,1040
+A4_no_gap,A4 No GAP,31,Wild animals crossing,0.8938271604938272,0.4444444444444444,430
+A4_no_gap,A4 No GAP,32,End of all speed and passing limits,0.8533333333333333,0.43333333333333335,132
+A4_no_gap,A4 No GAP,33,Turn right ahead,0.9438095238095238,0.49523809523809526,177
+A4_no_gap,A4 No GAP,34,Turn left ahead,0.9533333333333334,0.4666666666666667,84
+A4_no_gap,A4 No GAP,35,Ahead only,0.8928205128205129,0.43846153846153846,627
+A4_no_gap,A4 No GAP,36,Go straight or right,0.9394444444444444,0.4083333333333333,109
+A4_no_gap,A4 No GAP,37,Go straight or left,0.8644444444444445,0.23333333333333334,122
+A4_no_gap,A4 No GAP,38,Keep right,0.9553623188405796,0.672463768115942,462
+A4_no_gap,A4 No GAP,39,Keep left,0.8200000000000001,0.3,243
+A4_no_gap,A4 No GAP,40,Roundabout mandatory,0.8392592592592593,0.5444444444444444,217
+A4_no_gap,A4 No GAP,41,End of no passing,0.8244444444444444,0.2,158
+A4_no_gap,A4 No GAP,42,End of no passing for vehicles over 3.5 tonnes,0.7814814814814816,0.17777777777777778,295
+baseline_cnn,Baseline CNN,0,Speed limit (20 km/h),0.4277777777777778,0.0,515
+baseline_cnn,Baseline CNN,1,Speed limit (30 km/h),0.7446296296296296,0.06527777777777778,2758
+baseline_cnn,Baseline CNN,2,Speed limit (50 km/h),0.7453333333333333,0.08533333333333333,2865
+baseline_cnn,Baseline CNN,3,Speed limit (60 km/h),0.5888888888888889,0.006666666666666667,2775
+baseline_cnn,Baseline CNN,4,Speed limit (70 km/h),0.6263636363636363,0.05,3699
+baseline_cnn,Baseline CNN,5,Speed limit (80 km/h),0.775026455026455,0.24444444444444444,2126
+baseline_cnn,Baseline CNN,6,End of speed limit (80 km/h),0.5275555555555556,0.05333333333333334,1063
+baseline_cnn,Baseline CNN,7,Speed limit (100 km/h),0.6182222222222222,0.07555555555555556,2577
+baseline_cnn,Baseline CNN,8,Speed limit (120 km/h),0.5148148148148148,0.0044444444444444444,3275
+baseline_cnn,Baseline CNN,9,No passing,0.6573611111111111,0.07916666666666666,2467
+baseline_cnn,Baseline CNN,10,No passing for vehicles over 3.5 tonnes,0.7156565656565657,0.00909090909090909,2815
+baseline_cnn,Baseline CNN,11,Right-of-way at next intersection,0.7420634920634921,0.1880952380952381,1625
+baseline_cnn,Baseline CNN,12,Priority road,0.7533333333333334,0.24057971014492754,2553
+baseline_cnn,Baseline CNN,13,Yield,0.8598148148148148,0.2861111111111111,1514
+baseline_cnn,Baseline CNN,14,Stop,0.7639506172839506,0.16666666666666666,956
+baseline_cnn,Baseline CNN,15,No vehicles,0.6844444444444445,0.009523809523809525,994
+baseline_cnn,Baseline CNN,16,Vehicles over 3.5 tonnes prohibited,0.6186666666666666,0.02666666666666667,858
+baseline_cnn,Baseline CNN,17,No entry,0.7101851851851853,0.18611111111111112,1565
+baseline_cnn,Baseline CNN,18,General caution,0.5391452991452991,0.028205128205128206,2696
+baseline_cnn,Baseline CNN,19,Dangerous curve to the left,0.5711111111111111,0.0,386
+baseline_cnn,Baseline CNN,20,Dangerous curve to the right,0.7362962962962963,0.07777777777777778,356
+baseline_cnn,Baseline CNN,21,Double curve,0.42370370370370375,0.022222222222222223,778
+baseline_cnn,Baseline CNN,22,Bumpy road,0.5116666666666666,0.0,879
+baseline_cnn,Baseline CNN,23,Slippery road,0.6097777777777778,0.04,878
+baseline_cnn,Baseline CNN,24,Road narrows on the right,0.47629629629629633,0.0,707
+baseline_cnn,Baseline CNN,25,Road work,0.7526388888888889,0.18958333333333333,1781
+baseline_cnn,Baseline CNN,26,Traffic signals,0.6396296296296297,0.044444444444444446,973
+baseline_cnn,Baseline CNN,27,Pedestrians,0.3433333333333334,0.0,591
+baseline_cnn,Baseline CNN,28,Children crossing,0.6791111111111111,0.03333333333333333,722
+baseline_cnn,Baseline CNN,29,Bicycles crossing,0.7325925925925926,0.16666666666666666,361
+baseline_cnn,Baseline CNN,30,Beware of ice or snow,0.29688888888888887,0.013333333333333334,1582
+baseline_cnn,Baseline CNN,31,Wild animals crossing,0.6935802469135802,0.0,1241
+baseline_cnn,Baseline CNN,32,End of all speed and passing limits,0.4855555555555556,0.0,463
+baseline_cnn,Baseline CNN,33,Turn right ahead,0.7412698412698412,0.08095238095238096,815
+baseline_cnn,Baseline CNN,34,Turn left ahead,0.8411111111111111,0.4,286
+baseline_cnn,Baseline CNN,35,Ahead only,0.5788034188034188,0.07948717948717948,2464
+baseline_cnn,Baseline CNN,36,Go straight or right,0.705,0.1,531
+baseline_cnn,Baseline CNN,37,Go straight or left,0.4233333333333334,0.0,519
+baseline_cnn,Baseline CNN,38,Keep right,0.8420289855072464,0.26956521739130435,1635
+baseline_cnn,Baseline CNN,39,Keep left,0.5,0.0,675
+baseline_cnn,Baseline CNN,40,Roundabout mandatory,0.7548148148148148,0.35555555555555557,331
+baseline_cnn,Baseline CNN,41,End of no passing,0.59,0.0,369
+baseline_cnn,Baseline CNN,42,End of no passing for vehicles over 3.5 tonnes,0.38222222222222224,0.044444444444444446,834
+resnet18,ResNet-18,0,Speed limit (20 km/h),0.7377777777777778,0.0,236
+resnet18,ResNet-18,1,Speed limit (30 km/h),0.8201851851851851,0.03333333333333333,1942
+resnet18,ResNet-18,2,Speed limit (50 km/h),0.8025777777777777,0.04133333333333333,2221
+resnet18,ResNet-18,3,Speed limit (60 km/h),0.7619259259259259,0.06,1607
+resnet18,ResNet-18,4,Speed limit (70 km/h),0.6857575757575758,0.006060606060606061,3111
+resnet18,ResNet-18,5,Speed limit (80 km/h),0.831957671957672,0.4523809523809524,1588
+resnet18,ResNet-18,6,End of speed limit (80 km/h),0.5613333333333334,0.02666666666666667,987
+resnet18,ResNet-18,7,Speed limit (100 km/h),0.7161481481481482,0.10444444444444445,1916
+resnet18,ResNet-18,8,Speed limit (120 km/h),0.7549629629629631,0.017777777777777778,1654
+resnet18,ResNet-18,9,No passing,0.7748611111111111,0.00625,1621
+resnet18,ResNet-18,10,No passing for vehicles over 3.5 tonnes,0.7603030303030303,0.007575757575757576,2373
+resnet18,ResNet-18,11,Right-of-way at next intersection,0.8222222222222223,0.16666666666666666,1120
+resnet18,ResNet-18,12,Priority road,0.9123671497584541,0.3695652173913043,907
+resnet18,ResNet-18,13,Yield,0.9616666666666667,0.7291666666666666,414
+resnet18,ResNet-18,14,Stop,0.8891358024691358,0.15185185185185185,449
+resnet18,ResNet-18,15,No vehicles,0.7787301587301587,0.08095238095238096,697
+resnet18,ResNet-18,16,Vehicles over 3.5 tonnes prohibited,0.8124444444444445,0.0,422
+resnet18,ResNet-18,17,No entry,0.8216666666666667,0.05555555555555555,963
+resnet18,ResNet-18,18,General caution,0.6066666666666667,0.010256410256410256,2301
+resnet18,ResNet-18,19,Dangerous curve to the left,0.6566666666666666,0.03333333333333333,309
+resnet18,ResNet-18,20,Dangerous curve to the right,0.7792592592592592,0.07777777777777778,298
+resnet18,ResNet-18,21,Double curve,0.7992592592592592,0.14444444444444443,271
+resnet18,ResNet-18,22,Bumpy road,0.6544444444444444,0.0,622
+resnet18,ResNet-18,23,Slippery road,0.6728888888888889,0.006666666666666667,736
+resnet18,ResNet-18,24,Road narrows on the right,0.7088888888888889,0.03333333333333333,393
+resnet18,ResNet-18,25,Road work,0.8859722222222222,0.40625,821
+resnet18,ResNet-18,26,Traffic signals,0.7837037037037037,0.03888888888888889,584
+resnet18,ResNet-18,27,Pedestrians,0.33,0.0,603
+resnet18,ResNet-18,28,Children crossing,0.7244444444444444,0.0,620
+resnet18,ResNet-18,29,Bicycles crossing,0.8629629629629629,0.3111111111111111,185
+resnet18,ResNet-18,30,Beware of ice or snow,0.5964444444444444,0.04,908
+resnet18,ResNet-18,31,Wild animals crossing,0.722962962962963,0.05925925925925926,1122
+resnet18,ResNet-18,32,End of all speed and passing limits,0.6933333333333334,0.03333333333333333,276
+resnet18,ResNet-18,33,Turn right ahead,0.8965079365079365,0.21904761904761905,326
+resnet18,ResNet-18,34,Turn left ahead,0.8561111111111112,0.075,259
+resnet18,ResNet-18,35,Ahead only,0.76,0.11538461538461539,1404
+resnet18,ResNet-18,36,Go straight or right,0.89,0.15,198
+resnet18,ResNet-18,37,Go straight or left,0.7233333333333333,0.06666666666666667,249
+resnet18,ResNet-18,38,Keep right,0.929951690821256,0.6666666666666666,725
+resnet18,ResNet-18,39,Keep left,0.7177777777777778,0.06666666666666667,381
+resnet18,ResNet-18,40,Roundabout mandatory,0.8170370370370371,0.18888888888888888,247
+resnet18,ResNet-18,41,End of no passing,0.8022222222222222,0.0,178
+resnet18,ResNet-18,42,End of no passing for vehicles over 3.5 tonnes,0.7162962962962962,0.022222222222222223,383
